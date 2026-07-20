@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Haag House Press | Independent Publisher of Matt Haag's Illustrated Fiction</title>
+<meta name="description" content="Haag House Press is the independent publishing imprint of artist, illustrator, and author Matt Haag. Home of The Relic Order — a darkly whimsical middle grade fantasy series launching August 2026.">
+<meta name="keywords" content="Haag House Press, Matt Haag, The Relic Order, independent press, self-published fiction, middle grade fantasy, illustrated books">
+
+<!-- Social sharing -->
+<meta property="og:title" content="Haag House Press">
+<meta property="og:description" content="Independent publishing imprint of Matt Haag. Home of The Relic Order — launching August 2026.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/site/theatre-entrance.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav-brand"><span class="mark">H</span> Haag House Press</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#titles">Our Titles</a></li>
+      <li><a href="#about">About the Press</a></li>
+      <li><a href="#notify">Stay in the Loop</a></li>
+      <li><a href="https://relicorderbook.com" class="btn" target="_blank" rel="noopener">Visit The Relic Order</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image: url('assets/images/site/moonlit-trio.png');"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Est. Bountiful, Utah</div>
+    <h1>Haag House Press</h1>
+    <div class="subhead">Small press. Big worlds.</div>
+    <p>The independent publishing imprint of artist and author Matt Haag — self-published fiction, written and illustrated by hand, one book at a time.</p>
+    <div class="hero-actions">
+      <a href="#titles" class="btn btn-solid">See Our Titles</a>
+      <a href="#about" class="btn">About the Press</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="section-kicker">About</div>
+    <h2 class="section-heading">An independent press, built by hand</h2>
+    <div class="prose" style="text-align:center; color: var(--text-muted);">
+      <p>Haag House Press is the self-publishing imprint of Matt Haag, an artist, illustrator, and author who has been building worlds on paper since he was three years old. Every title from the press is written and illustrated entirely by Matt — no ghostwriters, no outside art department, just one storyteller seeing a book through from first sketch to final page.</p>
+      <p>The press is just getting started. Its first release, <em>The Relic Order</em>, is the opening book in a planned seven-part series — with more original stories to come.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="titles">
+  <div class="container">
+    <div class="section-kicker">Our Titles</div>
+    <div class="book-teaser">
+      <div class="book-teaser-art">
+        <img src="assets/images/site/theatre-entrance.png" alt="The Relic Order: The Treacherous Theatre — illustration">
+      </div>
+      <div class="book-teaser-text">
+        <div class="tag">Book One of Seven &middot; Coming August 2026</div>
+        <h2>The Relic Order</h2>
+        <p>Cedric is thirteen years old, an orphan, and slowly going mad. He has seven days to find the missing pieces of the world-gear before it all collapses — along with his mind. There's just one problem: the child collectors are hunting him.</p>
+        <p><em>Dark, funny, and impossible to put down. Roald Dahl meets Tim Burton.</em></p>
+        <div class="btn-row">
+          <a href="https://relicorderbook.com" class="btn btn-solid" target="_blank" rel="noopener">Visit relicorderbook.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="title-grid">
+      <div class="title-card-empty">
+        <span class="tag">In the works</span>
+        More titles from Haag House Press are in development. Check back for updates.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="pull-quote">&ldquo;Participation is mandatory. So is survival.&rdquo;</div>
+  </div>
+</section>
+
+<section id="notify">
+  <div class="container signup-box">
+    <div class="section-kicker">Stay in the Loop</div>
+    <h2 class="section-heading">Hear about new titles first.</h2>
+    <p class="lede">Sign up for news from Haag House Press — new releases, early looks at illustrations, and behind-the-scenes updates as the catalog grows.</p>
+
+    <form class="signup-form" action="https://assets.mailerlite.com/jsonp/2499077/forms/192489974207087839/subscribe" method="post" data-mailerlite>
+      <input type="email" name="fields[email]" placeholder="Your email address" required autocomplete="email">
+      <input type="hidden" name="ml-submit" value="1">
+      <input type="hidden" name="anticsrf" value="true">
+      <button type="submit" class="btn btn-solid">Sign Up</button>
+    </form>
+    <p class="signup-success" hidden>Thanks — you're on the list! We'll email you as new titles arrive.</p>
+    <p class="signup-note">No spam, ever. Just news about the books.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <p class="footer-note">Haag House Press is the independent publishing imprint of author and illustrator Matt Haag.</p>
+  <p class="footer-links"><a href="https://relicorderbook.com" target="_blank" rel="noopener">The Relic Order</a> &middot; <a href="https://spartacusdesign.com" target="_blank" rel="noopener">Spartacus Design</a></p>
+  <p>&copy; <span id="year"></span> Haag House Press</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
