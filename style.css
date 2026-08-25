@@ -4,8 +4,6 @@
    matt-haag-author-site / spartacusdesign-site.
    ============================================ */
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@600&display=swap');
-
 :root {
   --bg: #15120e;
   --bg-alt: #1c1712;
@@ -289,6 +287,7 @@ section.alt { background: var(--bg-alt); }
   box-shadow: 0 20px 50px var(--shadow);
 }
 .book-teaser-art img { filter: grayscale(0.3) sepia(0.4) contrast(1.1) brightness(0.75); }
+.book-teaser-art img.is-cover { filter: none; }
 .book-teaser-text .tag {
   font-family: 'Caveat', cursive;
   color: var(--accent-red-bright);
